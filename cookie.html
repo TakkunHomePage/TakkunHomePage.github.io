@@ -9,9 +9,9 @@
   <link rel="stylesheet" href="style.css">
   <script>
     try {
-      const savedTheme = localStorage.getItem("theme");
-      if (savedTheme === "true") document.documentElement.dataset.theme = "dark";
-      if (savedTheme === "false") document.documentElement.dataset.theme = "light";
+      const initialTheme = localStorage.getItem("theme");
+      if (initialTheme === "true") document.documentElement.dataset.theme = "dark";
+      if (initialTheme === "false") document.documentElement.dataset.theme = "light";
     } catch {}
   </script>
   <script src="script.js" defer></script>
