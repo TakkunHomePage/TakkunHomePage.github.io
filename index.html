@@ -1,358 +1,284 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-theme="light">
 <head>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>TakkunMC | HomePage</title>
-
-<meta name="description" content="Takkunlego0916(たっくん)のポートフォリオサイト。Minecraftサーバー運営、Paper/Spigotプラグイン開発、Windows・Androidアプリ開発、Web制作などのプロジェクトを紹介しています。">
-
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%233b82f6'/%3E%3Ctext x='50' y='69' font-size='55' font-family='Arial,sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
-
-<link rel="stylesheet" href="style.css">
-
-<meta property="og:title" content="TakkunMC | HomePage">
-<meta property="og:description" content="Minecraftプラグイン開発 / Windows・Androidアプリ開発 / Web制作">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://takkunlego0916.f5.si">
-<meta property="og:site_name" content="TakkunMC">
-<meta property="og:locale" content="ja_JP">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TakkunMC | HomePage">
-<meta name="twitter:description" content="Minecraftプラグイン開発 / Windows・Androidアプリ開発 / Web制作">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f1">
+  <title>Takkun | Portfolio</title>
+  <meta name="description" content="たっくんのポートフォリオ。Minecraftサーバー運営、プラグイン開発、デスクトップアプリ、Webサイトなどの制作物を紹介しています。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b5b49'/%3E%3Ctext x='32' y='44' font-size='38' font-family='Arial,sans-serif' font-weight='700' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="Takkun | Portfolio">
+  <meta property="og:description" content="Minecraft、アプリ、Web。たっくんの制作物を紹介しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://takkunlego0916.f5.si">
+  <meta property="og:site_name" content="Takkun">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Takkun | Portfolio">
+  <meta name="twitter:description" content="Minecraft、アプリ、Web。たっくんの制作物を紹介しています。">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "true") document.documentElement.dataset.theme = "dark";
+      if (savedTheme === "false") document.documentElement.dataset.theme = "light";
+    } catch {}
+  </script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-<div id="loader">
-
-<div class="loaderContent">
-
-<div class="loaderLogo">TakkunMC</div>
-
-<div class="loaderSpinner"></div>
-
-<p>Loading...</p>
-
-</div>
-
-</div>
-
-<div id="particles-js"></div>
-
-<div id="announcement">
-ゲームサイトはこちらへ移動しました →
-<a href="https://games.takkunlego0916.f5.si" target="_blank">ゲームサイト</a>
-<button onclick="closeAnnouncement()">✕</button>
-</div>
-
-<header>
-
-<div class="logo">TakkunMC</div>
-
-<nav id="navMenu">
-
-<a href="#about" data-lang="about">About</a>
-<a href="#projects" data-lang="projects">Projects</a>
-<a href="#links" data-lang="links">Links</a>
-<a href="#news" data-lang="news">News</a>
-
-</nav>
-
-<div class="headerControls">
-
-<button onclick="toggleLanguage()" title="Language">
-<i class="fa-solid fa-language"></i>
-</button>
-
-<button onclick="toggleTheme()" title="Theme">
-<i class="fa-solid fa-moon"></i>
-</button>
-
-<button class="menuButton" onclick="toggleMenu()">
-<i class="fa-solid fa-bars"></i>
-</button>
-
-</div>
-
-</header>
-
-
-<section class="hero">
-
-<h1 class="title">Welcome</h1>
-<p class="subtitle" data-lang="subtitle">Minecraftプラグイン開発 / Windows・Androidアプリ開発 / Web制作</p>
-
-<a class="mainButton" href="#projects">Projects</a>
-
-<a class="scrollHint" href="#about" title="Scroll">
-<i class="fa-solid fa-chevron-down"></i>
-</a>
-
-</section>
-
-
-<section id="about" class="reveal">
-
-<h2>About</h2>
-
-<div class="glass">
-
-<p data-lang="about_p1">Minecraftサーバーの運営や、Paper/Spigot向けプラグイン開発を中心に活動しています。ゲームプレイを損なわない自然な機能追加を意識してプラグインを作っています。</p>
-
-<p data-lang="about_p2">普段はWindows・Android向けのアプリや、ちょっとした作業を楽にするWebツールも制作しています。使う人が迷わず使える、シンプルで丁寧なUIを心がけています。</p>
-
-<div class="skillsRow">
-<span class="skillBadge">Java</span>
-<span class="skillBadge">JavaScript</span>
-<span class="skillBadge">Electron</span>
-<span class="skillBadge">C++</span>
-<span class="skillBadge">HTML / CSS</span>
-<span class="skillBadge">Paper API</span>
-</div>
-
-<div class="statsRow">
-
-<div class="statBox">
-<span class="statNum">11</span>
-<span class="statLabel" data-lang="stat_projects">プロジェクト</span>
-</div>
-
-<div class="statBox">
-<span class="statNum">3</span>
-<span class="statLabel" data-lang="stat_plugins">Minecraftプラグイン</span>
-</div>
-
-<div class="statBox">
-<span class="statNum">5</span>
-<span class="statLabel" data-lang="stat_apps">アプリ / ツール</span>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section id="projects" class="reveal">
-
-<h2>Projects</h2>
-
-<div class="filterTabs">
-<button class="filterTab active" data-filter="all" data-lang="filter_all">すべて</button>
-<button class="filterTab" data-filter="minecraft" data-lang="filter_minecraft">Minecraft</button>
-<button class="filterTab" data-filter="apps" data-lang="filter_apps">アプリ</button>
-<button class="filterTab" data-filter="web" data-lang="filter_web">Web</button>
-</div>
-
-<div class="grid">
-
-<div class="glass card" data-category="minecraft">
-<div class="cardIcon"><i class="fa-solid fa-server"></i></div>
-<h3>Minecraft Server</h3>
-<p data-lang="mc_server_desc">Natsuki Communityが運営するMinecraftサーバー本体です。誰でも気軽に参加できるサバイバルコミュニティを目指しています。</p>
-<div class="cardTags"><span class="tag">Paper</span><span class="tag">Community</span></div>
-<div class="cardLinks">
-<a href="https://erbominecraft.com" target="_blank" class="pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
-</div>
-</div>
-
-<div class="glass card" data-category="minecraft">
-<div class="cardIcon"><i class="fa-solid fa-plane-departure"></i></div>
-<h3>PremiumFly</h3>
-<p data-lang="premiumfly_desc">サバイバルモードでも二段ジャンプでクリエイティブのような飛行を楽しめるPaper向けプラグイン。権限や管理コマンドで付与でき、サウンド・パーティクル演出や多言語メッセージにも対応しています。</p>
-<div class="cardTags"><span class="tag">Java</span><span class="tag">Paper 1.21+</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/PremiumFly" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-<a href="https://premiumfly.f5.si/" target="_blank" class="pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
-</div>
-</div>
-
-<div class="glass card" data-category="minecraft">
-<div class="cardIcon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-<h3>Maintenance</h3>
-<p data-lang="maintenance_desc">サーバーのメンテナンス状態を管理するPaper向けプラグイン。即時メンテナンスに加えて時間指定での自動解除にも対応し、MOTD表示や設定のライブリロード、日英の多言語メッセージを備えています。</p>
-<div class="cardTags"><span class="tag">Java</span><span class="tag">Paper 1.21.x</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/Maintenance" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="minecraft">
-<div class="cardIcon"><i class="fa-solid fa-shield-halved"></i></div>
-<h3>AntiCivBreak</h3>
-<p data-lang="anticivbreak_desc">拠点破壊などの荒らし行為を検知して防ぐPaper/Spigot向けプラグイン。不審なブロック破壊を記録し、専用のGUIから確認できます。日本語・英語に対応。</p>
-<div class="cardTags"><span class="tag">Java</span><span class="tag">Paper/Spigot 1.21+</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/AntiCivBreak" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="minecraft">
-<div class="cardIcon"><i class="fa-solid fa-cubes"></i></div>
-<h3>Plugins</h3>
-<p data-lang="mc_plugins_desc">上記以外にもModrinthでPaper / Fabric向けのプラグイン・MODを公開しています。</p>
-<div class="cardTags"><span class="tag">Paper</span><span class="tag">Fabric</span></div>
-<div class="cardLinks">
-<a href="https://modrinth.com/user/takkun_mc_jp" target="_blank" class="pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Modrinth</a>
-</div>
-</div>
-
-<div class="glass card" data-category="apps web">
-<div class="cardIcon"><i class="fa-solid fa-gamepad"></i></div>
-<h3>Takkun's Game Portal</h3>
-<p data-lang="gameportal_desc">2048・テトリス・オセロ・マインスイーパー・数独・エンドレスラン・ブロック崩しなど、複数のブラウザゲームをまとめて遊べるゲームポータル。学校などインストール制限のある環境でも遊べるように作られており、Windows・Android向けのアプリ版も開発しています。</p>
-<div class="cardTags"><span class="tag">HTML/CSS/JS</span><span class="tag">Windows</span><span class="tag">Android</span></div>
-<div class="cardLinks">
-<a href="https://games.takkunlego0916.f5.si/" target="_blank" class="pill"><i class="fa-solid fa-play"></i> Play</a>
-<a href="https://github.com/Takkunlego0916/Takkunlego0916.github.io" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub (Web)</a>
-<a href="https://github.com/Takkunlego0916/Takkuns-Game-Portal" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub (App)</a>
-</div>
-</div>
-
-<div class="glass card" data-category="apps">
-<div class="cardIcon"><i class="fa-solid fa-folder-tree"></i></div>
-<h3>Folder Tree App</h3>
-<p data-lang="foldertree_desc">フォルダ構造を見やすいツリー表示で可視化できるWindows向けデスクトップアプリ。ダーク/ライトテーマの切り替えに加え、日本語・英語・中国語(簡体/繁体)・韓国語・スペイン語・フランス語・ドイツ語の8言語に対応しています。</p>
-<div class="cardTags"><span class="tag">Electron</span><span class="tag">Windows</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/Folder-Tree-App" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="apps">
-<div class="cardIcon"><i class="fa-solid fa-music"></i></div>
-<h3>Metronome</h3>
-<p data-lang="metronome_desc">リズム練習や作曲に使えるWindows向けデスクトップメトロノーム。BPM 20〜300の設定や拍子・分割の指定、タップテンポ機能を備え、キーボード操作やダーク/ライトテーマにも対応しています。</p>
-<div class="cardTags"><span class="tag">Electron</span><span class="tag">Windows</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/Metronome" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="apps">
-<div class="cardIcon"><i class="fa-solid fa-computer-mouse"></i></div>
-<h3>AutoClicker</h3>
-<p data-lang="autoclicker_desc">Windows・Android両対応のシンプルなオートクリッカー。クリック位置や間隔を自由に設定でき、Android版はフローティングUIとアクセシビリティ機能で操作します。</p>
-<div class="cardTags"><span class="tag">Windows</span><span class="tag">Android</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/AutoClicker" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="apps minecraft">
-<div class="cardIcon"><i class="fa-solid fa-plug"></i></div>
-<h3>MCBE Injector</h3>
-<p data-lang="mcbeinjector_desc">Minecraft Bedrock Edition向けの軽量なDLLインジェクター。C++で実装されたシンプルなGUIアプリで、直近に使用したDLLのパスを自動保存するなど、操作のしやすさを重視しています。</p>
-<div class="cardTags"><span class="tag">C++</span><span class="tag">Windows</span></div>
-<div class="cardLinks">
-<a href="https://github.com/Takkunlego0916/MCBE-Injector" target="_blank" class="pill"><i class="fa-brands fa-github"></i> GitHub</a>
-</div>
-</div>
-
-<div class="glass card" data-category="web">
-<div class="cardIcon"><i class="fa-solid fa-toolbox"></i></div>
-<h3>Web Tools</h3>
-<p data-lang="web_tools_desc">日常の作業やちょっとした変換・計算に使える、便利なWebツールをまとめたサイトです。</p>
-<div class="cardTags"><span class="tag">HTML/CSS/JS</span></div>
-<div class="cardLinks">
-<a href="https://utility.takkunlego0916.f5.si" target="_blank" class="pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
-</div>
-</div>
-
-</div>
-
-</section>
-
-
-<section id="links" class="reveal">
-
-<h2>Links</h2>
-
-<div class="grid">
-
-<a href="https://github.com/Takkunlego0916" class="cardLink" target="_blank">
-<div class="glass card">
-<h3>GitHub</h3>
-</div>
-</a>
-
-<a href="https://discord.gg/yEgmsXwP3J" class="cardLink" target="_blank">
-<div class="glass card">
-<h3>Discord</h3>
-</div>
-</a>
-
-</div>
-
-</section>
-
-<section id="news" class="reveal">
-
-<h2>Latest News</h2>
-
-<div class="grid">
-
-<div class="glass card">
-<i class="fa-solid fa-server"></i>
-<h3 data-lang="news1_title">サーバー更新</h3>
-<p data-lang="news1_text">
-Minecraftサーバーを最新版に更新しました。
-</p>
-</div>
-
-<div class="glass card">
-<i class="fa-solid fa-code"></i>
-<h3 data-lang="news2_title">新しいプラグイン</h3>
-<p data-lang="news2_text">
-新しいMinecraft Pluginを公開しました。
-</p>
-</div>
-
-<div class="glass card">
-<i class="fa-solid fa-diagram-project"></i>
-<h3 data-lang="news3_title">プロジェクトページを更新</h3>
-<p data-lang="news3_text">
-PremiumFly・Maintenance・Folder Tree Appなど、新しいプロジェクトを追加しました。
-</p>
-</div>
-
-</div>
-
-</section>
-
-
-<footer>
-
-<p>Copyright(©) 2026 Takkunlego0916. All rights reserved.</p>
-
-<a href="cookie.html">Cookie設定</a>
-
-</footer>
-
-
-<div id="cookieBanner">
-
-<p>このサイトではCookieを使用します。</p>
-
-<button onclick="acceptCookies()">同意する</button>
-
-<button onclick="openCookieSettings()">設定</button>
-
-</div>
-
-<button class="backToTop" id="backToTop" title="Top">
-<i class="fa-solid fa-arrow-up"></i>
-</button>
-
-
-<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-<script src="script.js"></script>
-
+  <a class="skip-link" href="#main" data-lang="skip">本文へ移動</a>
+
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="brand" href="#top" aria-label="Takkun ホーム">
+        <span class="brand-mark">T</span>
+        <span class="brand-name">Takkun</span>
+      </a>
+
+      <nav class="main-nav" id="navMenu" aria-label="メインナビゲーション">
+        <a href="#about" data-lang="nav_about">About</a>
+        <a href="#projects" data-lang="nav_projects">Projects</a>
+        <a href="#links" data-lang="nav_links">Links</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="utility-button" id="languageToggle" type="button" aria-label="英語に切り替え">EN</button>
+        <button class="utility-button" id="themeToggle" type="button" aria-label="ダークテーマに切り替え">Dark</button>
+        <button class="menu-button" id="menuToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="メニューを開く">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero site-width" id="top">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="hero-label" data-lang="hero_label">個人開発者・クリエイター</p>
+          <h1 class="hero-title" data-lang="hero_title">たっくん</h1>
+          <p class="hero-lead" data-lang="hero_lead">Minecraftサーバーの運営やプラグイン開発、デスクトップアプリ、Webサイトの制作をしています。</p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#projects" data-lang="hero_projects">制作したものを見る</a>
+            <a class="button-link" href="https://github.com/Takkunlego0916" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <h2 data-lang="focus_title">制作分野</h2>
+          <ul class="focus-list">
+            <li>
+              <span class="focus-name">Minecraft</span>
+              <span class="focus-detail" data-lang="focus_minecraft">サーバー運営・プラグイン</span>
+            </li>
+            <li>
+              <span class="focus-name" data-lang="focus_apps">Desktop Apps</span>
+              <span class="focus-detail" data-lang="focus_apps_detail">Windows・Androidアプリ</span>
+            </li>
+            <li>
+              <span class="focus-name">Web</span>
+              <span class="focus-detail" data-lang="focus_web">Webサイト・ブラウザツール</span>
+            </li>
+          </ul>
+          <p class="hero-aside-note" data-lang="focus_note">企画から実装、公開後の改善まで取り組んでいます。</p>
+        </aside>
+      </div>
+      <div class="hero-bottom">
+        <span data-lang="hero_bottom">制作物と開発プロジェクト</span>
+        <a href="#about" aria-label="Aboutへスクロール">↓</a>
+      </div>
+    </section>
+
+    <section class="content-section site-width reveal" id="about">
+      <div class="section-heading">
+        <p class="section-index">01</p>
+        <h2>About</h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-intro">
+          <h3 data-lang="about_heading">ソフトウェア開発を中心に、幅広く制作しています。</h3>
+        </div>
+        <div class="about-copy">
+          <p data-lang="about_p1">Minecraftサーバーの運営や、Paper / Spigot向けプラグインの開発をしています。遊びやすさと、運営・管理のしやすさの両方を考えて機能を設計しています。</p>
+          <p data-lang="about_p2">Windows・Android向けアプリやWebツールも制作しています。実際に使う場面を想像しながら、分かりやすく扱いやすいものにすることを大切にしています。</p>
+          <div class="skills-list" aria-label="使用技術">
+            <span>Java</span>
+            <span>JavaScript</span>
+            <span>Rust</span>
+            <span>Electron</span>
+            <span>C++</span>
+            <span>HTML / CSS</span>
+            <span>Paper API</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section site-width reveal" id="projects">
+      <div class="section-heading">
+        <p class="section-index">02</p>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-intro">
+        <p data-lang="projects_intro">開発・運営しているプロジェクトを紹介します。</p>
+        <div class="filter-tabs" role="group" aria-label="プロジェクトのカテゴリ">
+          <button class="filter-tab is-active" type="button" data-filter="all" aria-pressed="true" data-lang="filter_all">すべて</button>
+          <button class="filter-tab" type="button" data-filter="minecraft" aria-pressed="false">Minecraft</button>
+          <button class="filter-tab" type="button" data-filter="apps" aria-pressed="false" data-lang="filter_apps">アプリ</button>
+          <button class="filter-tab" type="button" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="minecraft">
+          <div class="project-meta"><span>Minecraft</span><span>Server</span></div>
+          <h3>Minecraft Server</h3>
+          <p data-lang="mc_server_desc">Natsuki Communityが運営するMinecraftサーバーです。サバイバルを中心に、プレイヤー同士で遊べるコミュニティを運営しています。</p>
+          <div class="project-tags"><span>Bedrock</span><span>Server Management</span></div>
+          <div class="project-links">
+            <a href="https://erbominecraft.com" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="minecraft">
+          <div class="project-meta"><span>Minecraft</span><span>Plugin</span></div>
+          <h3>PremiumFly</h3>
+          <p data-lang="premiumfly_desc">サバイバルモードで二段ジャンプによる飛行を追加するPaper向けプラグイン。権限・管理コマンド、演出、多言語メッセージに対応しています。</p>
+          <div class="project-tags"><span>Java</span><span>Paper 1.21+</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/PremiumFly" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://premiumfly.f5.si/" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="minecraft">
+          <div class="project-meta"><span>Minecraft</span><span>Plugin</span></div>
+          <h3>Maintenance</h3>
+          <p data-lang="maintenance_desc">サーバーのメンテナンス状態を管理するPaper向けプラグイン。即時・予約メンテナンス、自動解除、MOTD表示、設定の再読み込みに対応しています。</p>
+          <div class="project-tags"><span>Java</span><span>Paper 1.21.x</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/Maintenance" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="minecraft">
+          <div class="project-meta"><span>Minecraft</span><span>Plugin</span></div>
+          <h3>AntiCivBreak</h3>
+          <p data-lang="anticivbreak_desc">拠点破壊などの荒らし行為を検知するPaper / Spigot向けプラグイン。不審なブロック破壊を記録し、専用GUIから確認できます。</p>
+          <div class="project-tags"><span>Java</span><span>Paper / Spigot</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/AntiCivBreak" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="minecraft">
+          <div class="project-meta"><span>Minecraft</span><span>Plugins & Mods</span></div>
+          <h3>Other Minecraft Projects</h3>
+          <p data-lang="mc_plugins_desc">ほかにもPaper / Fabric向けのプラグインやMODを公開しています。</p>
+          <div class="project-tags"><span>Paper</span><span>Fabric</span></div>
+          <div class="project-links">
+            <a href="https://modrinth.com/user/takkun_mc_jp" target="_blank" rel="noopener noreferrer">Modrinth <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="apps web">
+          <div class="project-meta"><span>Apps / Web</span><span>Game Portal</span></div>
+          <h3>Takkun's Game Portal</h3>
+          <p data-lang="gameportal_desc">2048、テトリス、オセロ、マインスイーパー、数独などを遊べるブラウザゲーム集。Windows・Android向けアプリ版も開発しています。</p>
+          <div class="project-tags"><span>HTML / CSS / JS</span><span>Windows</span><span>Android</span></div>
+          <div class="project-links">
+            <a href="https://games.takkunlego0916.f5.si/" target="_blank" rel="noopener noreferrer">Play <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Takkunlego0916/Takkunlego0916.github.io" target="_blank" rel="noopener noreferrer">Web Source <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Takkunlego0916/Takkuns-Game-Portal" target="_blank" rel="noopener noreferrer">App Source <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="apps">
+          <div class="project-meta"><span>Apps</span><span>Windows</span></div>
+          <h3>Folder Tree App</h3>
+          <p data-lang="foldertree_desc">フォルダ構造をツリー形式で表示するWindows向けデスクトップアプリ。テーマ切り替えと8言語に対応しています。</p>
+          <div class="project-tags"><span>Electron</span><span>Windows</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/Folder-Tree-App" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="apps">
+          <div class="project-meta"><span>Apps</span><span>Windows</span></div>
+          <h3>Metronome</h3>
+          <p data-lang="metronome_desc">リズム練習や作曲向けのデスクトップメトロノーム。BPM、拍子、分割、タップテンポ、キーボード操作に対応しています。</p>
+          <div class="project-tags"><span>Electron</span><span>Windows</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/Metronome" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="apps">
+          <div class="project-meta"><span>Apps</span><span>Windows / Android</span></div>
+          <h3>AutoClicker</h3>
+          <p data-lang="autoclicker_desc">Windows・Android向けのオートクリッカー。クリック位置や間隔を設定でき、Android版はフローティングUIで操作できます。</p>
+          <div class="project-tags"><span>Windows</span><span>Android</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/AutoClicker" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="apps minecraft">
+          <div class="project-meta"><span>Apps</span><span>Windows</span></div>
+          <h3>MCBE Injector</h3>
+          <p data-lang="mcbeinjector_desc">Minecraft Bedrock Edition向けのWindowsアプリ。C++で実装し、直近に使用したDLLのパスを保存できます。</p>
+          <div class="project-tags"><span>C++</span><span>Windows</span></div>
+          <div class="project-links">
+            <a href="https://github.com/Takkunlego0916/MCBE-Injector" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-meta"><span>Web</span><span>Tools</span></div>
+          <h3>Web Tools</h3>
+          <p data-lang="web_tools_desc">変換や計算など、日常の作業に使えるブラウザ向けツールをまとめたサイトです。</p>
+          <div class="project-tags"><span>HTML / CSS / JS</span></div>
+          <div class="project-links">
+            <a href="https://utility.takkunlego0916.f5.si" target="_blank" rel="noopener noreferrer">Website <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="no-projects" id="noProjects" hidden data-lang="no_projects">このカテゴリのプロジェクトはありません。</p>
+    </section>
+
+    <section class="content-section site-width reveal" id="links">
+      <div class="section-heading">
+        <p class="section-index">03</p>
+        <h2>Links</h2>
+      </div>
+      <p class="links-intro" data-lang="links_intro">開発中のコードや活動はこちらから確認できます。</p>
+      <div class="external-links">
+        <a href="https://github.com/Takkunlego0916" target="_blank" rel="noopener noreferrer" class="external-link">
+          <span><strong>GitHub</strong><small data-lang="github_detail">ソースコード・開発プロジェクト</small></span>
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://discord.gg/yEgmsXwP3J" target="_blank" rel="noopener noreferrer" class="external-link">
+          <span><strong>Discord</strong><small data-lang="discord_detail">コミュニティ</small></span>
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a href="https://modrinth.com/user/takkun_mc_jp" target="_blank" rel="noopener noreferrer" class="external-link">
+          <span><strong>Modrinth</strong><small data-lang="modrinth_detail">Minecraftのプラグイン・MOD</small></span>
+          <span class="external-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <a class="footer-brand" href="#top">Takkun</a>
+      <p>© 2026 Takkunlego0916</p>
+      <a href="cookie.html" data-lang="storage_link">保存データについて</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="ページ上部へ戻る">↑</button>
 </body>
 </html>

@@ -1,102 +1,62 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" data-theme="light">
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Cookie設定</title>
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f1">
+  <title>保存データについて | Takkun</title>
+  <meta name="description" content="TakkunのWebサイトでブラウザーに保存するデータについて説明します。">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "true") document.documentElement.dataset.theme = "dark";
+      if (savedTheme === "false") document.documentElement.dataset.theme = "light";
+    } catch {}
+  </script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">T</span>
+        <span class="brand-name">Takkun</span>
+      </a>
+      <div class="cookie-header-actions">
+        <a class="button-link" href="index.html">Home <span aria-hidden="true">↗</span></a>
+        <button class="utility-button" id="themeToggle" type="button" aria-label="テーマを切り替え">Dark</button>
+      </div>
+    </div>
+  </header>
 
-<header>
+  <main class="site-width cookie-page">
+    <p class="hero-label">Privacy</p>
+    <h1>保存データについて</h1>
+    <p>このサイトではCookieを使用していません。テーマや言語の選択など、サイトの表示に必要な情報をブラウザーのローカルストレージに保存します。</p>
 
-<div class="logo">TakkunMC</div>
+    <div class="storage-list">
+      <section class="storage-item">
+        <h2>テーマ</h2>
+        <p>ライト・ダークの表示設定を保存します。次回アクセス時にも同じテーマで表示します。</p>
+      </section>
+      <section class="storage-item">
+        <h2>言語</h2>
+        <p>日本語・英語の選択を保存します。次回アクセス時にも選択した言語で表示します。</p>
+      </section>
+    </div>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="cookie.html">Cookie設定</a>
-</nav>
+    <div class="cookie-actions">
+      <button class="button-primary" id="resetPreferences" type="button">表示設定をリセット</button>
+    </div>
+  </main>
 
-</header>
-
-<section class="cookiePage">
-
-<h1>Cookie設定</h1>
-
-<p>
-このサイトでは、サービス改善のためCookieを使用しています。
-以下から設定を変更できます。
-</p>
-
-<div class="glass cookieCard">
-
-<h3>必須Cookie</h3>
-
-<p>
-サイトの基本機能に必要なCookieです。  
-このCookieは無効にできません。
-</p>
-
-<label class="switch">
-<input type="checkbox" checked disabled>
-<span class="slider"></span>
-</label>
-
-</div>
-
-
-<div class="glass cookieCard">
-
-<h3>解析Cookie</h3>
-
-<p>
-アクセス解析などに使用されます。
-</p>
-
-<label class="switch">
-<input type="checkbox" id="analyticsCookie">
-<span class="slider"></span>
-</label>
-
-</div>
-
-
-<div class="glass cookieCard">
-
-<h3>マーケティングCookie</h3>
-
-<p>
-広告やトラッキングに使用されます。
-</p>
-
-<label class="switch">
-<input type="checkbox" id="marketingCookie">
-<span class="slider"></span>
-</label>
-
-</div>
-
-
-<div class="cookieButtons">
-
-<button class="mainButton" onclick="saveCookieSettings()">
-設定を保存
-</button>
-
-<button onclick="resetCookieSettings()">
-リセット
-</button>
-
-</div>
-
-</section>
-
-<script src="script.js"></script>
-
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <a class="footer-brand" href="index.html">Takkun</a>
+      <p>© 2026 Takkunlego0916</p>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
 </body>
 </html>
